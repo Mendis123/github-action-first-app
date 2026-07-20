@@ -12,7 +12,6 @@ class UserController extends Controller
            "name" => 'kalpana',
             "role" => "admin",
             'create_at' => 'today',
-            'update_at' => 'yesterday'
         ]);
     }
 }
